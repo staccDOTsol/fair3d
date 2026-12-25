@@ -4,8 +4,8 @@ import React from "react";
 export const Branding = () => (
   <VStack>
     <HStack spacing={4}>
-      <Link isExternal href="https://twitter.com/STACCart">
-        @STACCart
+      <Link isExternal href="https://twitter.com/staccoverflow">
+        @staccoverflow
       </Link>
       <Link isExternal href="https://github.com/staccDOTsol">
        GitHub
